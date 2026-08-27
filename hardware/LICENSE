@@ -1,0 +1,24 @@
+Copyright (c) 2026 The Drone Community
+
+This source describes Open Hardware and is licensed under the CERN-OHL-P v2.
+
+You may redistribute and modify this source and make products using it under
+the terms of the CERN-OHL-P v2 (https://ohwr.org/cern_ohl_p_v2.txt).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+Please see the CERN-OHL-P v2 for applicable conditions.
+
+-------------------------------------------------------------------------------
+BEFORE PUBLISHING: replace this notice with the full CERN-OHL-P v2 text from
+https://ohwr.org/cern_ohl_p_v2.txt so the repository carries the licence itself
+rather than a pointer to it. Confirm CERN-OHL-P is the variant you want:
+
+  CERN-OHL-P  permissive. Anyone can make, sell and modify boards without
+              publishing their changes.
+  CERN-OHL-W  weakly reciprocal. Modifications to the design must be shared.
+  CERN-OHL-S  strongly reciprocal. Anything built on it must be shared.
+
+If you pick a different one, update README.md and lib/opensource.ts on the
+website in the same commit.
+-------------------------------------------------------------------------------
